@@ -1,0 +1,24 @@
+{
+  "name": "astrotalk",
+  "version": "1.0.0",
+  "description": "AstroTalk - Chat with AI-powered astrologers",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && python app.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "astrology",
+    "ai",
+    "chatbot",
+    "mistral"
+  ],
+  "author": "",
+  "license": "MIT"
+}
